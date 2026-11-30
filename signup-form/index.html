@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>signup-form</title>
+  </head>
+  <body>
+    <header>
+      <h1>فرم ثبت نام</h1>
+    </header>
+    <main>
+      <h2>اطلاعات کاربری</h2>
+      <form>
+        <label for="username">نام کاربری:</label>
+        <input type="text" id="username" name="username" required />
+        <label for="email">ایمیل:</label>
+        <input type="email" id="email" name="email" required />
+        <label for="password">رمز عبور:</label>
+        <input type="password" id="password" name="password" />
+        <label for="tel">شماره تلفن:</label>
+        <input type="tel" id="tel" name="tel" />
+        <label for="level">سطح</label>
+        <label for="message">پیام</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <select id="level" name="level">
+          <option value="beginner">مبتدی</option>
+          <option value="intermediate">متوسط</option>
+          <option value="advanced">پیشرفته</option>
+        </select>
+        <input type="checkbox" id="terms" name="terms" required />
+        <label for="terms">قوانین را می‌پذیرم</label>
+        <button type="submit">ارسال</button>
+      </form>
+    </main>
+    <footer></footer>
+  </body>
+</html>
